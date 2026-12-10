@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: fleet-vllm-metrics
+Version: 0.1.0
+Summary: Per-chunk prefill metrics for the vLLM fleet monitor
+License: MIT
+Requires-Python: >=3.10
+Requires-Dist: prometheus-client

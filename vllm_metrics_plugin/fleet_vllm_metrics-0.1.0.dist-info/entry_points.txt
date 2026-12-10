@@ -1,0 +1,2 @@
+[vllm.stat_logger_plugins]
+fleet_prefill = fleet_vllm_metrics:FleetPrefillStatLogger
